@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="nl-BE">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Webwiz Gestructureerde Bekabeling - Arnaud Boydens</title>
+  <meta name="description" content="Netwerkontwerp en gestructureerde bekabeling voor de nieuwe kantoren van Webwiz, uitgewerkt met Packet Tracer, rack-layout, aankooplijst en patchplan.">
+  <link rel="stylesheet" href="css/tailwind.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+  <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+    Ga naar de inhoud
+  </a>
+
+  <header class="bg-white shadow-sm border-b border-gray-200">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4 flex-wrap">
+      <a href="index.html" class="inline-flex items-center gap-2 text-2xl font-bold text-primary tracking-wide focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
+        <img src="assets/images/logo-removebg-preview.png" alt="Logo van Arnaud Boydens" width="120" height="48" class="h-10 w-auto object-contain">
+        <span>Arnaud Boydens</span>
+      </a>
+      <nav aria-label="Hoofdnavigatie">
+        <ul class="flex flex-wrap justify-center gap-6 text-sm sm:text-base font-medium">
+          <li><a href="index.html" class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Home</a></li>
+          <li><a href="portfolio.html" class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Portfolio</a></li>
+          <li><a href="project.html" aria-current="page" class="text-secondary border-b-2 border-secondary pb-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Project</a></li>
+          <li><a href="contact.html" class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="flex-grow max-w-7xl mx-auto w-full px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
+    <main id="inhoud" class="lg:col-span-2 space-y-8">
+      <article class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-gray-100">
+        <a href="portfolio.html" class="inline-flex items-center text-sm font-semibold text-secondary hover:text-primary transition mb-6 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
+          <svg class="h-4 w-4 mr-1" aria-hidden="true" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M10 19l-7-7m0 0l7-7m-7 7h18" />
+          </svg>
+          Terug naar projecten
+        </a>
+
+        <div class="mb-8">
+          <span class="bg-blue-50 text-secondary border border-blue-100 text-xs px-3 py-1 rounded-full font-bold uppercase tracking-wider mb-3 inline-block">
+            Datacom &amp; Netwerken
+          </span>
+          <h1 class="text-3xl sm:text-4xl font-extrabold text-gray-900 font-serif tracking-tight mb-2">
+            Webwiz: Gestructureerde bekabeling &amp; netwerkopbouw
+          </h1>
+          <p class="text-gray-500">
+            Ontwerp van een gestructureerd en schaalbaar kantoornetwerk op de vierde verdieping voor de verhuis van firma Webwiz.
+          </p>
+        </div>
+
+        <figure class="mb-8">
+          <img src="assets/images/webwizLayout.png" alt="Grondplan en gestructureerde netwerkbekabeling voor het Webwiz-kantoor" width="900" height="500" class="w-full h-64 sm:h-96 object-cover rounded-xl border border-gray-300">
+          <figcaption class="mt-2 text-sm text-gray-600">
+            Gestructureerde netwerkopbouw met verhoogde vloeren, wandoutlets en centrale patchkasten voor Webwiz.
+          </figcaption>
+        </figure>
+
+        <div class="text-gray-700 space-y-6">
+          <h2 class="text-xl font-bold text-primary border-b border-gray-100 pb-2">Situatieschets</h2>
+          <p>
+            De groeiende firma Webwiz verhuist naar een nieuwe kantoorlocatie op de vierde verdieping met 24 werkplekken. Een eerder aangeleverd netwerkontwerp hield geen rekening met gestructureerde bekabeling of alle bedrijfseisen, wat zou leiden tot losliggende kabels, onbeveiligde switches op de werkvloer en moeilijk onderhoud.
+          </p>
+          <p>
+            Voor het nieuwe ontwerp moest het netwerk alle toestellen betrouwbaar en single-homed ondersteunen: 20 vaste desktops, 4 vaste kantoorlaptops (zowel bedraad als draadloos), 6 draadloze uitleenlaptops, 24 VoIP-telefoons, 6 verspreide MFP-printers en 2 on-premises servers met beperkte fysieke toegang.
+          </p>
+
+          <h2 class="text-xl font-bold text-primary border-b border-gray-100 pb-2 mt-8">Uitdagingen &amp; Oplossingen</h2>
+          <ul class="space-y-3 list-none pl-0">
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div>
+                <strong class="text-gray-900">Fysieke beveiliging &amp; toegangsbeheer:</strong>
+                Alle switches, patchpanelen en de 2 on-premises servers zijn ondergebracht in een afgesloten serverruimte/rack zodat eindgebruikers niet aan actieve netwerkapparatuur of bekabeling kunnen.
+              </div>
+            </li>
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div>
+                <strong class="text-gray-900">Gestructureerde bekabeling via verhoogde vloer:</strong>
+                Gebruikgemaakt van de kabeldragers onder de verhoogde vloer langs binnen- en buitenmuren naar vaste wandoutlets, met rekening voor maximale kabellengtes en bend points.
+              </div>
+            </li>
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div>
+                <strong class="text-gray-900">Schaalbaarheid &amp; onderhoudbaarheid:</strong>
+                 Voldoende vrije patchpanel- en switchpoorten en extra outlets voorzien voor toekomstige uitbreidingen (zoals nieuwe werkplekken, extra wifi-dekking of netwerkprinters), gecombineerd met duidelijke poortidentificatie voor snelle foutopsporing.
+              </div>
+            </li>
+          </ul>
+
+          <h2 class="text-xl font-bold text-primary border-b border-gray-100 pb-2 mt-8">Opgeleverde Deliverables &amp; Resultaat</h2>
+          <p>
+            Het volledige ontwerp is in duo uitgewerkt en gedocumenteerd in vier op elkaar afgestemde deliverables:
+          </p>
+          <ul class="space-y-2 list-none pl-0">
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div><strong class="text-gray-900">Bekabelingsplan (Cisco Packet Tracer .pkt):</strong> Volledig grondplan met bend points, outlets, draadloze dekking en patchverbindingen.</div>
+            </li>
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div><strong class="text-gray-900">Rack Layout (PDF):</strong> Overzicht van de U-indeling in het rack en de onderlinge poortverbindingen tussen actieve componenten.</div>
+            </li>
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div><strong class="text-gray-900">Patchplan (Excel .xls):</strong> Volledige mapping van outlet-punches, patchpanelen en switchpoorten inclusief filterbare vrije poorten.</div>
+            </li>
+            <li class="flex items-start">
+              <span class="text-secondary mr-3 font-bold mt-1" aria-hidden="true">▹</span>
+              <div><strong class="text-gray-900">Aankooplijst (PDF):</strong> Gedetailleerde materiaallijst met eenheidsprijzen, totaalprijzen en datasheets voor bekabeling, outlets, patchpanelen, switches en racktoebehoren.</div>
+            </li>
+          </ul>
+        </div>
+      </article>
+    </main>
+
+    <aside class="lg:col-span-1 space-y-8">
+      <section class="bg-white p-6 sm:p-8 rounded-2xl shadow-sm border border-gray-100">
+        <h2 class="font-bold text-xl mb-6 flex items-center text-gray-900">
+          <span class="text-secondary mr-2 font-mono" aria-hidden="true">01.</span> Project Info
+        </h2>
+
+        <div class="space-y-4">
+          <div class="flex justify-between items-center border-b border-gray-100 pb-3">
+            <span class="text-sm font-bold text-gray-700">Vak</span>
+            <span class="text-sm text-gray-500">Datacom &amp; Netwerken</span>
+          </div>
+          <div class="flex justify-between items-center border-b border-gray-100 pb-3">
+            <span class="text-sm font-bold text-gray-700">Rol</span>
+            <span class="text-sm text-gray-500">Netwerkontwerper (Duo)</span>
+          </div>
+          <div class="flex justify-between items-center border-b border-gray-100 pb-3">
+            <span class="text-sm font-bold text-gray-700">Omgeving</span>
+            <span class="text-sm text-gray-500">24 werkplekken / 1 verdieping</span>
+          </div>
+        </div>
+
+        <h3 class="text-sm font-bold text-gray-700 mt-6 mb-3">Gebruikte Technologieën &amp; Tools</h3>
+        <div class="flex flex-wrap gap-2">
+          <span class="bg-blue-50 text-primary border border-blue-200 text-xs px-3 py-1.5 rounded-md font-semibold">Cisco Packet Tracer</span>
+          <span class="bg-blue-50 text-primary border border-blue-200 text-xs px-3 py-1.5 rounded-md font-semibold">Gestructureerde Bekabeling</span>
+          <span class="bg-blue-50 text-primary border border-blue-200 text-xs px-3 py-1.5 rounded-md font-semibold">Rack &amp; Patchplan</span>
+          <span class="bg-blue-50 text-primary border border-blue-200 text-xs px-3 py-1.5 rounded-md font-semibold">VoIP &amp; Wi-Fi</span>
+        </div>
+      </section>
+
+  <footer class="bg-white border-t border-gray-200 mt-auto">
+    <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
+      <p>&copy; 2026 Arnaud Boydens. Alle rechten voorbehouden. | Lier, België</p>
+      <div class="flex items-center gap-4 flex-wrap justify-center">
+        <span>+32 468 06 52 64</span>
+        <span class="text-gray-300 hidden sm:inline" aria-hidden="true">|</span>
+        <a href="mailto:arnaudboydens803@gmail.com" class="text-secondary hover:text-primary transition-colors font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
+          arnaudboydens803@gmail.com
+        </a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
