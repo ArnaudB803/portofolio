@@ -9,53 +9,60 @@
         content="Portfolio van Arnaud Boydens, student Systeem- en Netwerkbeheer aan AP Hogeschool in Lier. Bekijk mijn ervaring, projecten en contactgegevens.">
     <link rel="stylesheet" href="css/tailwind.css">
     <link rel="stylesheet" href="css/style.css">
+    <script src="js/dark-mode.js" defer></script>
+    <script src="js/script.js" defer></script>
+
 </head>
 
-<body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
+<body class="bg-gray-50 text-gray-800 dark:bg-gray-950 dark:text-gray-100 font-sans flex flex-col min-h-screen transition-colors">
     <a href="#inhoud"
-        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+        class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 dark:focus:bg-gray-900 dark:focus:text-blue-300 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
         Ga naar de inhoud
     </a>
 
-    <header class="bg-white shadow-sm border-b border-gray-200">
+    <header class="bg-white dark:bg-gray-900 shadow-sm border-b border-gray-200 dark:border-gray-800">
         <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4 flex-wrap">
             <a href="index.html"
-                class="inline-flex items-center gap-2 text-2xl font-bold text-primary tracking-wide focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
-                <img src="assets/images/logo-removebg-preview.png" alt="Logo van Arnaud Boydens" width="120" height="48"
+                class="inline-flex items-center gap-2 text-2xl font-bold text-primary dark:text-white tracking-wide focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
+                <img src="assets/images/logo.webp" alt="Logo van Arnaud Boydens" width="120" height="48"
                     class="h-10 w-auto object-contain">
                 <span>Arnaud Boydens</span>
             </a>
 
-            <nav aria-label="Hoofdnavigatie">
-                <ul class="flex flex-wrap justify-center gap-6 text-sm sm:text-base font-medium">
-                    <li><a href="index.html" aria-current="page"
-                            class="text-secondary border-b-2 border-secondary pb-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Home</a>
-                    </li>
-                    <li><a href="portfolio.html"
-                            class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Portfolio</a>
-                    </li>
-                    <li><a href="project.html"
-                            class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Project</a>
-                    </li>
-                    <li><a href="contact.html"
-                            class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Contact</a>
-                    </li>
-                </ul>
-            </nav>
+            <div class="flex flex-wrap items-center justify-center gap-6">
+                <nav aria-label="Hoofdnavigatie">
+                    <ul class="flex flex-wrap justify-center gap-6 text-sm sm:text-base font-medium">
+                        <li><a href="index.html" aria-current="page"
+                                class="text-secondary dark:text-teal-400 border-b-2 border-secondary dark:border-teal-400 pb-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Home</a>
+                        </li>
+                        <li><a href="portfolio.html"
+                                class="text-gray-500 dark:text-gray-300 hover:text-secondary dark:hover:text-teal-400 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Portfolio</a>
+                        </li>
+                        <li><a href="contact.html"
+                                class="text-gray-500 dark:text-gray-300 hover:text-secondary dark:hover:text-teal-400 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Contact</a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <button type="button" data-theme-toggle
+                    class="rounded-lg border border-gray-300 dark:border-gray-700 bg-gray-100 dark:bg-gray-800 px-3.5 py-1.5 text-sm font-medium text-gray-800 dark:text-gray-100 hover:bg-gray-200 dark:hover:bg-gray-700 transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
+                    Donkere modus
+                </button>
+            </div>
         </div>
     </header>
 
     <div class="flex-grow max-w-7xl mx-auto w-full px-4 py-10 grid grid-cols-1 lg:grid-cols-3 gap-10">
         <main id="inhoud" class="lg:col-span-2 space-y-12">
             <section
-                class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100 flex flex-col items-center text-center">
+                class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800 flex flex-col items-center text-center">
                 <div
-                    class="w-40 h-40 rounded-full bg-gray-200 border-4 border-secondary overflow-hidden shadow-lg mb-6">
-                    <img src="assets/images/profiel-foto.jpg" alt="Profielfoto van Arnaud Boydens" width="160"
+                    class="w-40 h-40 rounded-full bg-gray-200 dark:bg-gray-800 border-4 border-secondary overflow-hidden shadow-lg mb-6">
+                    <img src="assets/images/profiel-foto.webp" alt="Profielfoto van Arnaud Boydens" width="160"
                         height="160" class="profiel-foto">
                 </div>
-                <h1 class="text-4xl font-extrabold text-gray-900 mb-2 font-serif tracking-tight">Arnaud Boydens</h1>
-                <p class="text-gray-500 tracking-widest uppercase text-sm font-semibold mb-8">
+                <h1 class="text-4xl font-extrabold text-gray-900 dark:text-white mb-2 font-serif tracking-tight">Arnaud Boydens</h1>
+                <p class="text-gray-500 dark:text-gray-400 tracking-widest uppercase text-sm font-semibold mb-8">
                     Student Systeem- en Netwerkbeheer | Lier, België
                 </p>
 
@@ -70,27 +77,27 @@
                 </a>
             </section>
 
-            <section class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                <h2 class="text-2xl font-bold mb-8 text-gray-900">Werkervaring &amp; Engagement</h2>
+            <section class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800">
+                <h2 class="text-2xl font-bold mb-8 text-gray-900 dark:text-white">Werkervaring &amp; Engagement</h2>
 
                 <div class="border-l-2 border-secondary pl-8 space-y-8 relative ml-2">
                     <article class="relative">
                         <span
-                            class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary border-2 border-white ring-2 ring-secondary"
+                            class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary dark:bg-gray-900 border-2 border-white dark:border-gray-900 ring-2 ring-secondary"
                             aria-hidden="true"></span>
-                        <h3 class="font-bold text-lg text-primary">Erasmus+ Stage</h3>
-                        <p class="text-sm text-secondary font-medium mb-2">Maldron Hotel Smithfield</p>
-                        <p class="text-gray-600">Internationale werkervaring opgedaan met vlotte service, organisatie en
+                        <h3 class="font-bold text-lg text-primary dark:text-teal-400">Erasmus+ Stage</h3>
+                        <p class="text-sm text-secondary dark:text-teal-300 font-medium mb-2">Maldron Hotel Smithfield</p>
+                        <p class="text-gray-600 dark:text-gray-300">Internationale werkervaring opgedaan met vlotte service, organisatie en
                             teamwork.</p>
                     </article>
 
                     <article class="relative">
                         <span
-                            class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary border-2 border-white ring-2 ring-secondary"
+                            class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary dark:bg-gray-900 border-2 border-white dark:border-gray-900 ring-2 ring-secondary"
                             aria-hidden="true"></span>
-                        <h3 class="font-bold text-lg text-primary">Vrijwilliger Jeugdwerking</h3>
-                        <p class="text-sm text-secondary font-medium mb-2">Moeve vzw &amp; OverKop</p>
-                        <p class="text-gray-600">
+                        <h3 class="font-bold text-lg text-primary dark:text-teal-400">Vrijwilliger Jeugdwerking</h3>
+                        <p class="text-sm text-secondary dark:text-teal-300 font-medium mb-2">Moeve vzw &amp; OverKop</p>
+                        <p class="text-gray-600 dark:text-gray-300">
                             Betrokken bij barwerking en evenementen bij Moeve vzw en actief als toegankelijk
                             aanspreekpunt voor jongeren bij OverKop.
                         </p>
@@ -98,39 +105,12 @@
                 </div>
             </section>
 
-            <section class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                <h2 class="text-2xl font-bold mb-8 text-gray-900">IT Projecten</h2>
-
-                <div class="border-l-2 border-secondary pl-8 space-y-8 relative ml-2">
-                    <article class="relative">
-                        <span
-                            class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary border-2 border-white ring-2 ring-secondary"
-                            aria-hidden="true"></span>
-                        <h3 class="font-bold text-lg text-primary">Thuisnetwerk &amp; Linux Backup</h3>
-                        <p class="text-sm text-secondary font-medium mb-2">Netwerkbeheer &amp; Automatisatie</p>
-                        <p class="text-gray-600">
-                            Segmentatie met VLAN's, netwerkmonitoring en geautomatiseerde backups naar lokale opslag.
-                        </p>
-                    </article>
-
-                    <article class="relative">
-                        <span
-                            class="absolute -left-[41px] top-1 w-4 h-4 rounded-full bg-primary border-2 border-white ring-2 ring-secondary"
-                            aria-hidden="true"></span>
-                        <h3 class="font-bold text-lg text-primary">Scripting &amp; Tools</h3>
-                        <p class="text-sm text-secondary font-medium mb-2">Python &amp; C#</p>
-                        <p class="text-gray-600">
-                            Ontwikkeling van desktoptools, automatisatiescripts en monitoringoplossingen.
-                        </p>
-                    </article>
-                </div>
-            </section>
         </main>
 
         <aside class="lg:col-span-1 space-y-8">
-            <section class="bg-primary text-white p-8 rounded-2xl shadow-sm h-fit">
+            <section class="bg-primary dark:bg-slate-900 border border-transparent dark:border-slate-800 text-white p-8 rounded-2xl shadow-sm h-fit">
                 <h2 class="font-bold text-2xl mb-6 flex items-center">
-                    <span class="text-secondary mr-3 text-lg font-mono" aria-hidden="true">01.</span> Over mij
+                    <span class="text-secondary dark:text-teal-400 mr-3 text-lg font-mono" aria-hidden="true">01.</span> Over mij
                 </h2>
                 <div class="text-gray-300 space-y-4 text-sm leading-relaxed">
                     <p>
@@ -148,57 +128,48 @@
 
                 <p class="mt-6 mb-3 text-sm text-white font-medium">Technologieën &amp; Tools:</p>
                 <ul class="grid grid-cols-2 gap-2 text-sm text-gray-300 font-mono">
-                    <li class="flex items-center"><span class="text-secondary mr-2" aria-hidden="true">▹</span> Linux
+                    <li class="flex items-center"><span class="text-secondary dark:text-teal-400 mr-2" aria-hidden="true">▹</span> Linux
                         &amp; Windows Server</li>
-                    <li class="flex items-center"><span class="text-secondary mr-2" aria-hidden="true">▹</span> Cisco
+                    <li class="flex items-center"><span class="text-secondary dark:text-teal-400 mr-2" aria-hidden="true">▹</span> Cisco
                         &amp; Netwerken</li>
-                    <li class="flex items-center"><span class="text-secondary mr-2" aria-hidden="true">▹</span> Python
+                    <li class="flex items-center"><span class="text-secondary dark:text-teal-400 mr-2" aria-hidden="true">▹</span> Python
                         &amp; C#</li>
-                    <li class="flex items-center"><span class="text-secondary mr-2" aria-hidden="true">▹</span> HTML
+                    <li class="flex items-center"><span class="text-secondary dark:text-teal-400 mr-2" aria-hidden="true">▹</span> HTML
                         &amp; Tailwind CSS</li>
                 </ul>
             </section>
 
-            <section class="bg-white p-8 rounded-2xl shadow-sm border border-gray-100">
-                <h2 class="font-bold text-2xl mb-6 flex items-center text-gray-900">
-                    <span class="text-secondary mr-3 text-lg font-mono" aria-hidden="true">02.</span> Talen
+            <section class="bg-white dark:bg-gray-900 p-8 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800">
+                <h2 class="font-bold text-2xl mb-6 flex items-center text-gray-900 dark:text-white">
+                    <span class="text-secondary dark:text-teal-400 mr-3 text-lg font-mono" aria-hidden="true">02.</span> Talen
                 </h2>
 
                 <div class="space-y-4">
-                    <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-                        <span class="font-bold text-gray-800">Nederlands</span>
+                    <div class="flex items-center justify-between border-b border-gray-100 dark:border-gray-800 pb-2">
+                        <span class="font-bold text-gray-800 dark:text-gray-200">Nederlands</span>
                         <span
                             class="bg-secondary text-white text-xs px-3 py-1 rounded-full font-semibold">Moedertaal</span>
                     </div>
-                    <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-                        <span class="font-bold text-gray-800">Engels</span>
-                        <span class="bg-blue-100 text-blue-700 text-xs px-3 py-1 rounded-full font-semibold">Zeer
+                    <div class="flex items-center justify-between border-b border-gray-100 dark:border-gray-800 pb-2">
+                        <span class="font-bold text-gray-800 dark:text-gray-200">Engels</span>
+                        <span class="bg-blue-100 text-blue-700 dark:bg-blue-950 dark:text-blue-300 text-xs px-3 py-1 rounded-full font-semibold">Zeer
                             Goed</span>
                     </div>
-                    <div class="flex items-center justify-between border-b border-gray-100 pb-2">
-                        <span class="font-bold text-gray-800">Frans</span>
+                    <div class="flex items-center justify-between border-b border-gray-100 dark:border-gray-800 pb-2">
+                        <span class="font-bold text-gray-800 dark:text-gray-200">Frans</span>
                         <span
-                            class="bg-orange-100 text-orange-700 text-xs px-3 py-1 rounded-full font-semibold">Basis</span>
+                            class="bg-orange-100 text-orange-700 dark:bg-orange-950 dark:text-orange-300 text-xs px-3 py-1 rounded-full font-semibold">Basis</span>
                     </div>
                 </div>
             </section>
         </aside>
     </div>
 
-    <footer class="bg-white border-t border-gray-200 mt-auto">
-        <div
-            class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-            <p>&copy; 2026 Arnaud Boydens. Alle rechten voorbehouden. | Lier, België</p>
-            <div class="flex items-center gap-4 flex-wrap justify-center">
-                <span>+32 468 06 52 64</span>
-                <span class="text-gray-300 hidden sm:inline" aria-hidden="true">|</span>
-                <a href="mailto:arnaudboydens803@gmail.com"
-                    class="text-secondary hover:text-primary transition-colors font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
-                    arnaudboydens803@gmail.com
-                </a>
-            </div>
-        </div>
-    </footer>
+    <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 mt-auto">
+  <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+    <p>&copy; <span data-year>2026</span> Arnaud Boydens. Alle rechten voorbehouden. | Lier, België</p>
+  </div>
+</footer>
 </body>
 
 </html>

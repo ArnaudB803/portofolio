@@ -7,6 +7,7 @@
   <meta name="description" content="Uitgewerkte projectbeschrijving, aanpak en gebruikte technologieën van Arnaud Boydens.">
   <link rel="stylesheet" href="css/tailwind.css">
   <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans flex flex-col min-h-screen">
   <a href="#inhoud" class="sr-only focus:not-sr-only focus:absolute focus:left-2 focus:top-2 focus:z-50 focus:rounded-lg focus:bg-white focus:px-4 focus:py-2 focus:text-blue-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700">
@@ -16,14 +17,13 @@
   <header class="bg-white shadow-sm border-b border-gray-200">
     <div class="max-w-7xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4 flex-wrap">
       <a href="index.html" class="inline-flex items-center gap-2 text-2xl font-bold text-primary tracking-wide focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
-        <img src="assets/images/logo-removebg-preview.png" alt="Logo van Arnaud Boydens" width="120" height="48" class="h-10 w-auto object-contain">
+        <img src="assets/images/logo.webp" alt="Logo van Arnaud Boydens" width="120" height="48" class="h-10 w-auto object-contain">
         <span>Arnaud Boydens</span>
       </a>
       <nav aria-label="Hoofdnavigatie">
         <ul class="flex flex-wrap justify-center gap-6 text-sm sm:text-base font-medium">
           <li><a href="index.html" class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Home</a></li>
           <li><a href="portfolio.html" class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Portfolio</a></li>
-          <li><a href="project.html" aria-current="page" class="text-secondary border-b-2 border-secondary pb-1 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Project</a></li>
           <li><a href="contact.html" class="text-gray-500 hover:text-secondary transition focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">Contact</a></li>
         </ul>
       </nav>
@@ -133,17 +133,10 @@
     </aside>
   </div>
 
-  <footer class="bg-white border-t border-gray-200 mt-auto">
-    <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500">
-      <p>&copy; 2026 Arnaud Boydens. Alle rechten voorbehouden. | Lier, België</p>
-      <div class="flex items-center gap-4 flex-wrap justify-center">
-        <span>+32 468 06 52 64</span>
-        <span class="text-gray-300 hidden sm:inline" aria-hidden="true">|</span>
-        <a href="mailto:arnaudboydens803@gmail.com" class="text-secondary hover:text-primary transition-colors font-medium focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-700 rounded">
-          arnaudboydens803@gmail.com
-        </a>
-      </div>
-    </div>
-  </footer>
+  <footer class="bg-white dark:bg-gray-900 border-t border-gray-200 dark:border-gray-800 mt-auto">
+  <div class="max-w-7xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-gray-500 dark:text-gray-400">
+    <p>&copy; <span data-year>2026</span> Arnaud Boydens. Alle rechten voorbehouden. | Lier, België</p>
+  </div>
+</footer>
 </body>
 </html>
