@@ -1,0 +1,50 @@
+[
+  {
+    "titel": "Webwiz Gestructureerde Bekabeling",
+    "categorie": "Datacom & Netwerken",
+    "samenvatting": "Volledig gestructureerd netwerkontwerp voor 24 werkplekken inclusief Packet Tracer-plan, rack-layout, patchplan en aankooplijst.",
+    "afbeelding": "assets/images/packetLogo.webp",
+    "alt": "Netwerkbekabeling en kantoorontwerp voor Webwiz",
+    "url": "webwiz.html"
+  },
+  {
+    "titel": "Project 2",
+    "categorie": "Systeembeheer",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "assets/images/logo.webp",
+    "alt": "Placeholder afbeelding voor Project 2",
+    "url": "project-2.html"
+  },
+  {
+    "titel": "Project 3",
+    "categorie": "Netwerken",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "assets/images/logo.webp",
+    "alt": "Placeholder afbeelding voor Project 3",
+    "url": "project-3.html"
+  },
+  {
+    "titel": "Project 4",
+    "categorie": "Linux & Server",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "assets/images/logo.webp",
+    "alt": "Placeholder afbeelding voor Project 4",
+    "url": "project-4.html"
+  },
+  {
+    "titel": "Project 5",
+    "categorie": "Automatisatie",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "assets/images/logo.webp",
+    "alt": "Placeholder afbeelding voor Project 5",
+    "url": "project-5.html"
+  },
+  {
+    "titel": "Project 6",
+    "categorie": "Monitoring",
+    "samenvatting": "De nieuwste projecten komen weldra online.",
+    "afbeelding": "assets/images/logo.webp",
+    "alt": "Placeholder afbeelding voor Project 6",
+    "url": "project-6.html"
+  }
+]

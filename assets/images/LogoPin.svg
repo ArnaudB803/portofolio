@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="ab-grad" x1="12" y1="52" x2="54" y2="10" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#13507c" />
+      <stop offset="100%" stop-color="#189fa5" />
+    </linearGradient>
+  </defs>
+
+  <rect width="64" height="64" rx="14" fill="#0b0f17" />
+
+  <circle cx="14" cy="18" r="2.5" fill="#189fa5" />
+  <line x1="14" y1="18" x2="22" y2="24" stroke="#189fa5" stroke-width="2" />
+  <circle cx="50" cy="46" r="2.5" fill="#13507c" />
+  <line x1="42" y1="40" x2="50" y2="46" stroke="#13507c" stroke-width="2" />
+
+  <path d="M12 50 L45 17 L37 17 L37 12 L53 12 L53 28 L48 28 L48 20 L16 52 Z" fill="url(#ab-grad)" />
+  <circle cx="25" cy="39" r="3" fill="#0b0f17" stroke="#189fa5" stroke-width="2" />
+  <circle cx="38" cy="26" r="3" fill="#0b0f17" stroke="#189fa5" stroke-width="2" />
+
+  <text x="32" y="35" text-anchor="middle" dominant-baseline="central" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="25" letter-spacing="-1">AB</text>
+</svg>

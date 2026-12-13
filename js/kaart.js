@@ -1,6 +1,6 @@
 const lierCoordinaten = [51.1313, 4.5704];
 
-const kaart = L.map("kaart").setView(lierCoordinaten, 14);
+const kaart = L.map("kaart").setView(lierCoordinaten, 10);
 
 L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
   maxZoom: 19,
@@ -8,7 +8,7 @@ L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
 }).addTo(kaart);
 
 const abIcoon = L.icon({
-  iconUrl: "assets/images/LogoPin.svg",
+  iconUrl: "assets/images/logo.webp",
   iconSize: [64, 64],
   iconAnchor: [32, 32],
   popupAnchor: [0, -32]
